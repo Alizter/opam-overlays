@@ -10,7 +10,7 @@ license: "LGPL-2.1-or-later WITH OCaml-LGPL-linking-exception"
 authors: "Xavier Leroy and many contributors"
 homepage: "https://ocaml.org"
 bug-reports: "https://github.com/ocaml-dune/opam-overlays/issues"
-dev-repo: "git+https://github.com/dra27/ocaml.git#backport-4.10"
+dev-repo: "git+https://github.com/Alizter/ocaml.git#relocatable-4.10.0"
 depends: [
   "ocaml" {= "4.10.0" & post}
   "base-unix" {post}
@@ -38,12 +38,12 @@ build: [
 install: [make "install"]
 url {
   src: "https://github.com/Alizter/ocaml/releases/download/relocatable-4.10.0/ocaml-4.10.0+dune.tar.gz"
-  checksum: "sha256=de1cd0ed8ff599b587296631e09941daa1fb82af129f7fd51de71563e7579a71"
+  checksum: "sha256=68aec15832fd4ed52e655f6768780975fb40d7a43c7a1bd7c3dfa4f58517a298"
 }
 post-messages: [
   "A failure in the middle of the build may be caused by build parallelism
    (enabled by default).
-   Please file a bug report at https://github.com/ocaml/opam-repository/issues"
+   Please file a bug report at https://github.com/ocaml-dune/opam-overlays/issues"
   {failure & jobs > 1}
   "You can try installing again including --jobs=1
    to force a sequential build instead."

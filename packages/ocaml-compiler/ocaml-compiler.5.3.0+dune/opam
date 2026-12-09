@@ -26,7 +26,7 @@ authors: [
 ]
 homepage: "https://ocaml.org"
 bug-reports: "https://github.com/ocaml-dune/opam-overlays/issues"
-dev-repo: "git+https://github.com/dra27/ocaml.git#backport-5.3"
+dev-repo: "git+https://github.com/Alizter/ocaml.git#relocatable-5.3.0"
 depends: [
   # This is OCaml 5.3.0
   "ocaml" {= "5.3.0" & post}
@@ -77,7 +77,7 @@ build: [
     "--prefix=%{prefix}%"
     "--with-relative-libdir=../lib/ocaml" {os != "win32"}
     "--with-relative-libdir=..\\lib\\ocaml" {os = "win32"}
-    "--enable-runtime-search"
+    "--enable-runtime-search=always"
     "--enable-runtime-search-target"
     "--docdir=%{doc}%/ocaml"
     "--with-flexdll=%{flexdll:share}%" {os = "win32" & flexdll:installed}
